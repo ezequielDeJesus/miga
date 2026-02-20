@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Miga - Planejamento de Casamento</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Dancing+Script:wght@600&amp;family=Caveat:wght@500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0075bb",
+                        "fendi": "#EBE5DA",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211116",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "handwritten": ["Dancing Script", "cursive"],
+                        "sketch": ["Caveat", "cursive"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .scrapbook-bg {
+            background-color: #E8E4D6;
+            background-image: radial-gradient(#a39581 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+
+        .washi-tape {
+            background: rgba(235, 71, 126, 0.3);
+            mask-image: url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+        }
+
+        .paper-shadow {
+            box-shadow: 3px 3px 12px rgba(0, 0, 0, 0.12);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="font-display scrapbook-bg text-[#0075bb] min-h-screen flex flex-col overflow-x-hidden">
+    <!-- Header / Top Bar -->
+    <div class="flex items-center justify-between p-4 pt-6">
+        <button class="size-10 flex items-center justify-center bg-white/50 rounded-full border border-primary/10">
+            <span class="material-symbols-outlined text-primary">menu</span>
+        </button>
+        <h1 class="text-2xl font-bold tracking-tighter text-primary italic">Miga</h1>
+        <button
+            class="size-10 flex items-center justify-center bg-white/50 rounded-full border border-primary/10 relative">
+            <span class="material-symbols-outlined text-primary">notifications</span>
+            <span class="absolute top-2 right-2 size-2 bg-primary rounded-full"></span>
+        </button>
+    </div>
+    <!-- Hero / Countdown -->
+    <div class="px-6 py-8 text-center relative">
+        <!-- Decorative Sketch -->
+        <div class="absolute top-2 left-4 opacity-30 rotate-12">
+            <span class="material-symbols-outlined text-4xl text-primary">auto_awesome</span>
+        </div>
+        <h2 class="font-handwritten text-3xl text-primary mb-1">150 dias para o grande dia</h2>
+        <p class="font-sketch text-xl">Oi, Beatriz! O que vamos planejar hoje?</p>
+    </div>
+    <!-- Main Feature Grid -->
+    <div class="flex-1 px-4 pb-32 relative mt-4">
+        <!-- Card 1: Provador Mágico -->
+        <a href="../provador_mágico_-_fundo_e8e4d6/code.html" class="absolute top-0 left-4 w-40 z-20">
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-12 h-5 washi-tape z-10 opacity-70 rotate-3"></div>
+            <div class="p-2 pb-4 rounded-sm paper-shadow transform -rotate-3 hover:rotate-0 transition-transform duration-300 border-b-2 border-r border-black/5"
+                style="background-color: #ffeaea;">
+                <div class="aspect-square bg-[#fcf8f9] mb-2 overflow-hidden rounded-sm">
+                    <img alt="Bridal Dress" class="w-full h-full object-cover grayscale-[10%]"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcf4pEzkWLXxNIPmB4pZcQeWJRahfsFWgt7lQ8yF_olgPFsiRbBbCb7hSZvxYyZP8bhzUe_Hr9lIpVzMDw4rDhZ7uO_m7vQKN8HGWMYbW3G-SF7DDo-46WlGiw5UrlQME2pRlRtAwGyIeDrv300hyMZzqRhle2YNEvVliHFRwTHiJeDeOTrwGPC2Z7AK5QSpnDRhIrPQHb6LV-4W7TccQA1YQrZeyTOGHVVrysTu3GNClIYXMIv71mupW24PhGniSvAQJQOEwNqSrx" />
+                </div>
+                <h3 class="font-sketch text-base font-bold text-center leading-tight">Provador Mágico</h3>
+            </div>
+        </a>
+        <!-- Card 2: Chat com a Miga -->
+        <a href="../chat_miga_-_sem_opções_rápidas/code.html" class="absolute top-4 right-4 w-36 z-10">
+            <div class="p-2 pb-4 rounded-sm paper-shadow transform rotate-6 hover:rotate-0 transition-transform duration-300 border-b-2 border-r border-black/5"
+                style="background-color: #ffeaea;">
+                <div
+                    class="aspect-square bg-primary/10 mb-2 overflow-hidden rounded-sm flex flex-col items-center justify-center text-primary">
+                    <span class="material-symbols-outlined text-4xl mb-1">forum</span>
+                    <span class="text-[8px] font-bold uppercase tracking-widest">Always Here</span>
+                </div>
+                <h3 class="font-sketch text-base font-bold text-center leading-tight text-primary">Chat com a Miga</h3>
+            </div>
+            <!-- Heart Sticker -->
+            <div class="absolute -top-2 -right-2 bg-primary text-white p-1.5 rounded-full shadow-md scale-90">
+                <span class="material-symbols-outlined text-[10px] block">favorite</span>
+            </div>
+        </a>
+        <!-- Card 3: Decorador de Sonhos -->
+        <a href="../decorador_de_sonhos_-_novas_cores_2/code.html" class="absolute top-48 left-8 w-44 z-30">
+            <div class="p-2 pb-4 rounded-sm paper-shadow transform rotate-2 hover:rotate-0 transition-transform duration-300 border-b-2 border-r border-black/5"
+                style="background-color: #ffeaea;">
+                <div class="aspect-square bg-[#fcf8f9] mb-2 overflow-hidden rounded-sm">
+                    <img alt="Wedding Flowers" class="w-full h-full object-cover grayscale-[15%]"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs8JoTSQZqHfvQidUVq4CsXNqUWS1PJPLBbs9EYDeXXdVnn_9iTXv6zxFSoegCta_rYR7GtAEsj-ZT68GqkoCV6_eauElbVB3j1jli4RxPvyWpfrKHg0vtcvtgvmdodAz4akUIUfPYS-H2B3MtfF8PSkX-WOxqf1f9AI3gmK_lfsjdv5fOB_uJLjMnVetkHH9Hu9kSN7TOVqwtmI0bj63KG_-ft3ejdx4LLSuJkKPWAWELQRqsHY6-VRqXJ9Q0pSBqkt6lXluS3j8N" />
+                </div>
+                <h3 class="font-sketch text-base font-bold text-center leading-tight">Decorador de Sonhos</h3>
+            </div>
+            <div class="absolute -bottom-2 -left-3 text-primary/40 rotate-12">
+                <span class="material-symbols-outlined text-3xl">favorite</span>
+            </div>
+        </a>
+        <!-- Card 4: Guia da Noiva -->
+        <div class="absolute top-52 right-6 w-36 z-20">
+            <div class="absolute -top-1 -right-4 w-10 h-4 bg-blue-300/40 transform rotate-45 z-10"></div>
+            <div class="p-2 pb-4 rounded-sm paper-shadow transform -rotate-4 hover:rotate-0 transition-transform duration-300 border-b-2 border-r border-black/5"
+                style="background-color: #ffeaea;">
+                <div
+                    class="aspect-square bg-primary/5 mb-2 overflow-hidden rounded-sm flex flex-col items-center justify-center">
+                    <span class="material-symbols-outlined text-primary text-4xl">auto_stories</span>
+                </div>
+                <h3 class="font-sketch text-base font-bold text-center leading-tight">Guia da Noiva</h3>
+            </div>
+        </div>
+        <!-- Decorative elements to fill space -->
+        <div class="absolute top-40 right-1/2 translate-x-1/2 opacity-20">
+            <span class="material-symbols-outlined text-6xl text-[#6b5e4c]">auto_awesome_motion</span>
+        </div>
+    </div>
+    <!-- Bottom Navigation Bar -->
+    <div class="fixed bottom-0 left-0 right-0 z-50">
+        <div
+            class="bg-white/90 backdrop-blur-md border-t border-primary/10 flex justify-around items-center px-2 pb-6 pt-3 paper-shadow">
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="../moodboard_interativo_com_perguntas_visuais/code.html" style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">book</span>
+                <span class="text-[8px] font-bold uppercase tracking-tighter">Moodboard</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-primary" href="../home_miga_-_novas_cores/code.html"
+                style="color: #0075bb;">
+                <span class="material-symbols-outlined fill-1">home</span>
+                <span class="text-[8px] font-bold uppercase tracking-tighter">Início</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="../provador_mágico_-_fundo_e8e4d6/code.html" style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">checkroom</span>
+                <span class="text-[8px] font-bold uppercase tracking-tighter">Provador</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="../chat_miga_-_sem_opções_rápidas/code.html" style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">chat</span>
+                <span class="text-[8px] font-bold uppercase tracking-tighter">Chat</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="../decorador_de_sonhos_-_novas_cores_2/code.html" style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">palette</span>
+                <span class="text-[8px] font-bold uppercase tracking-tighter">Decorador</span>
+            </a>
+            <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+                href="../catálogo_de_indicações_-_cores_personalizadas/code.html"
+                style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">person</span>
+                <span class="text-[8px] font-bold uppercase tracking-tighter">Perfil</span>
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>

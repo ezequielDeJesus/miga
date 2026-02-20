@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Miga - Provador Mágico</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0075bb",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#211116",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        .paper-texture {
+            background-color: #E8E4D6
+        }
+
+        .washi-tape {
+            background-image: linear-gradient(135deg, rgba(0, 117, 187, 0.2) 25%, transparent 25%, transparent 50%, rgba(0, 117, 187, 0.2) 50%, rgba(0, 117, 187, 0.2) 75%, transparent 75%, transparent);
+            background-size: 20px 20px
+        }
+
+        .polaroid-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.1)
+        }
+
+        .scribble-font {
+            font-family: "Plus Jakarta Sans", cursive;
+            font-style: italic
+        }
+    </style>
+    <style>
+        .paper-texture {
+            background-color: #E8E4D6
+        }
+
+        .washi-tape {
+            background-image: linear-gradient(135deg, rgba(0, 117, 187, 0.2) 25%, transparent 25%, transparent 50%, rgba(0, 117, 187, 0.2) 50%, rgba(0, 117, 187, 0.2) 75%, transparent 75%, transparent);
+            background-size: 20px 20px
+        }
+
+        .polaroid-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2), 0 4px 6px -2px rgba(0, 0, 0, 0.1)
+        }
+
+        .scribble-font {
+            font-family: "Plus Jakarta Sans", cursive;
+            font-style: italic
+        }
+    </style>
+</head>
+
+<body class="dark:bg-background-dark font-display text-[#211116] dark:text-white min-h-screen flex flex-col"
+    style="background-color: #E8E4D6;">
+    <div
+        class="relative flex h-auto min-h-screen w-full flex-col paper-texture group/design-root overflow-x-hidden max-w-md mx-auto shadow-2xl">
+        <!-- Top Navigation -->
+        <div class="flex items-center p-4 pb-2 justify-between z-10">
+            <div
+                class="text-primary flex size-10 shrink-0 items-center justify-center bg-white/80 rounded-full shadow-sm">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </div>
+            <div class="flex flex-col items-center">
+                <h1 class="text-primary text-2xl font-extrabold leading-tight tracking-tight uppercase italic">Miga</h1>
+                <p class="text-[10px] font-bold tracking-widest text-[#0075bb] -mt-1 uppercase">Bestie Bridal Guide</p>
+            </div>
+            <div class="flex w-10 items-center justify-end">
+                <button
+                    class="flex size-10 items-center justify-center rounded-full bg-white/80 shadow-sm text-primary">
+                    <span class="material-symbols-outlined">favorite</span>
+                </button>
+            </div>
+        </div>
+        <main class="flex-1 px-4 py-2">
+            <!-- Header Title with Scrapbook Ornament -->
+            <div class="relative mb-6 text-center">
+                <h2 class="text-[#1b0e12] text-2xl font-bold leading-tight tracking-tight">Provador Mágico</h2>
+                <div class="absolute -top-2 -right-2 rotate-12 opacity-80">
+                    <div class="w-16 h-6 washi-tape border border-primary/20 rounded-sm"></div>
+                </div>
+                <p class="text-sm text-[#0075bb] italic mt-1 scribble-font">Let's find "The One" together! ✨</p>
+            </div>
+            <!-- The Magic Canvas (Polaroid Style) -->
+            <div class="relative mx-auto mb-8">
+                <!-- Washi Tape Accents -->
+                <div
+                    class="absolute -top-4 left-1/2 -translate-x-1/2 z-20 w-24 h-8 bg-primary/30 mix-blend-multiply rotate-2 flex items-center justify-center border border-white/20">
+                    <span class="text-[10px] uppercase font-bold text-white tracking-widest">Bridal Look</span>
+                </div>
+                <div class="bg-[#ffeaea] p-3 pb-12 polaroid-shadow rounded-sm rotate-1 transform-gpu">
+                    <div class="relative aspect-[4/5] overflow-hidden bg-white/50 rounded-sm group">
+                        <img class="w-full h-full object-cover grayscale-[20%] opacity-90 transition-all group-hover:scale-105 duration-700"
+                            data-alt="A portrait of a woman waiting to try on a wedding dress"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7gFx41TR-O6FxuohNQvvAUq1x4FZKG2ExqzFQta64G_Exfe4f8MU9p3XUYyeyIFYZN5Km3eDi30GfD0DoU7FZvrWLMugKQn3c7zoCjAN0ZNMvouMKR4yy6qxwDi7euCFNUcJ7ycQLpsvJiStCS779Jo2h-B2PnYQMF1ez_pbZW28hB3s4SwAbHGNdWbGtaYZk4YvHMJhUgjboCFl-nTCa078hDDY0uBhFZ-s1p1ZWKboN3Pz4hRPgtQwrjPcGKfGcvST8EHwr1XVe" />
+                        <!-- Magic Overlay / Sparkle Effect -->
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent pointer-events-none">
+                        </div>
+                        <div class="absolute top-4 right-4 text-white drop-shadow-lg">
+                            <span class="material-symbols-outlined animate-pulse text-4xl">auto_awesome</span>
+                        </div>
+                        <!-- Empty State Action -->
+                        <button
+                            class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white/90 backdrop-blur-sm px-6 py-3 rounded-full shadow-xl border-2 border-primary text-primary font-bold flex items-center gap-2 transform active:scale-95 transition-transform">
+                            <span class="material-symbols-outlined">add_a_photo</span>
+                            Upload Photo
+                        </button>
+                    </div>
+                    <div class="mt-4 text-center">
+                        <p class="scribble-font text-[#0075bb] text-lg">My Dream Dress...</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Style Selectors (Washi Tape Style) -->
+            <div class="mb-4">
+                <h3 class="text-[#1b0e12] text-sm font-bold leading-tight tracking-wider uppercase mb-3 px-1">Escolha o
+                    Corte</h3>
+                <div class="flex gap-3 overflow-x-auto pb-4 no-scrollbar">
+                    <div
+                        class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-sm bg-primary text-white px-5 shadow-md border-b-2 border-primary/20 -rotate-1">
+                        <span class="material-symbols-outlined text-sm">colors_spark</span>
+                        <p class="text-sm font-bold uppercase tracking-tight">A-line</p>
+                    </div>
+                    <div
+                        class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-sm bg-white text-[#0075bb] px-5 shadow-sm border border-[#ffeaea]">
+                        <span class="material-symbols-outlined text-sm">water_drop</span>
+                        <p class="text-sm font-medium uppercase tracking-tight">Sereia</p>
+                    </div>
+                    <div
+                        class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-sm bg-white text-[#0075bb] px-5 shadow-sm border border-[#ffeaea]">
+                        <span class="material-symbols-outlined text-sm">storm</span>
+                        <p class="text-sm font-medium uppercase tracking-tight">Princesa</p>
+                    </div>
+                    <div
+                        class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-sm bg-white text-[#0075bb] px-5 shadow-sm border border-[#ffeaea]">
+                        <span class="material-symbols-outlined text-sm">rectangle</span>
+                        <p class="text-sm font-medium uppercase tracking-tight">Reto</p>
+                    </div>
+                    <div
+                        class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-sm bg-white text-[#0075bb] px-5 shadow-sm border border-[#ffeaea]">
+                        <span class="material-symbols-outlined text-sm">local_florist</span>
+                        <p class="text-sm font-medium uppercase tracking-tight">Boho</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Dress Catalog (Cards with tape) -->
+            <div class="grid grid-cols-2 gap-4 mb-20">
+                <div class="relative bg-[#ffeaea] p-2 shadow-sm rounded-sm">
+                    <div class="absolute -top-2 left-1/4 w-10 h-4 bg-primary/20 rotate-12"></div>
+                    <div class="aspect-square bg-white rounded-sm mb-2 overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="Silk minimal a-line wedding dress"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjf3Wp5psYEc7ELCZyGT-knL4TYuyXoDF0hzUdLUZt4spVaPuoK8uMBkiQxTcMrCO7Rt-Nw4JFoooHRThHeuB074GOPXsP7RBv9DkzyFqr0IzZoSCx6L_z9VJNtYKDoUZ-eiJkybWZpsQVGWtAu7ENVfSHHeK6BYveGjVW6TAhjEab7fF6Bhoa_MXV6d6L-b54NNuRxfofLWCdWR_zVxH4KY37R_T8rlAQPy4ZnB70DrZKVwFqRgEl33zzEI2V2-3JVXDjR8MNIdbS" />
+                    </div>
+                    <p class="text-[10px] font-bold text-[#1b0e12] uppercase truncate">Classic Satin</p>
+                </div>
+                <div class="relative bg-[#ffeaea] p-2 shadow-sm rounded-sm">
+                    <div class="absolute -top-2 right-1/4 w-10 h-4 bg-primary/20 -rotate-12"></div>
+                    <div class="aspect-square bg-white rounded-sm mb-2 overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="Lace details a-line wedding dress"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwuq8IQdwfbfhELEXN8Dbp-HQbv8hFegTnygyci1x8OFrT1yNQHz-SsLfqVSdO5ti4kTtQUeXcsaFd9GO-bWinHjseAd8bRNPc05vxFGOnrBhAPhBNUhg9oc1ZLx5M31tUmhJqfz6ZVXiXxVXqaNTqcmTVOxxsFLfqTOoQh-YgDdMSLYIQr3dtFEEnYlstIiFzYfKdD2eFBldVNr6Bl3Nm-oOuo0uBqSz1PRuObvvcHHG3bfINy0G0jQ3PZAG7_Ym87M_s4tQ5MLl_" />
+                    </div>
+                    <p class="text-[10px] font-bold text-[#1b0e12] uppercase truncate">Floral Lace</p>
+                </div>
+            </div>
+        </main>
+        <!-- Fixed Bottom Actions -->
+        <div class="sticky bottom-0 left-0 right-0 p-4 bg-gradient-to-t to-transparent from-[#E8E4D6] via-[#E8E4D6]">
+            <button
+                class="w-full bg-primary hover:bg-[#d63d71] text-white py-4 rounded-xl shadow-lg shadow-primary/30 flex items-center justify-center gap-3 font-bold text-lg transform active:scale-[0.98] transition-all">
+                <span class="material-symbols-outlined">magic_button</span>
+                Gerar Provador Mágico
+            </button>
+        </div>
+        <!-- Bottom Navigation Bar -->
+        <div
+            class="flex gap-1 border-t border-[#f3e7eb] bg-[#fcf8f9]/90 backdrop-blur-md px-2 pb-6 pt-3 mt-auto sticky bottom-0 left-0 right-0 z-50">
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 hover:text-primary transition-opacity"
+                href="../moodboard_interativo_com_perguntas_visuais/code.html" style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">book</span>
+                <p class="text-[8px] font-bold tracking-tighter text-[#0075bb] -mt-1 uppercase">Moodboard</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 hover:text-primary transition-opacity"
+                href="../home_miga_-_novas_cores/code.html" style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">home</span>
+                <p class="text-[8px] font-bold tracking-tighter text-[#0075bb] -mt-1 uppercase">Início</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary"
+                href="../provador_mágico_-_fundo_e8e4d6/code.html" style="color: #0075bb;">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">checkroom</span>
+                <p class="text-[8px] font-bold tracking-tighter text-[#0075bb] -mt-1 uppercase">Provador</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 hover:text-primary transition-opacity"
+                href="../chat_miga_-_sem_opções_rápidas/code.html" style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">chat</span>
+                <p class="text-[8px] font-bold tracking-tighter text-[#0075bb] -mt-1 uppercase">Chat</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 hover:text-primary transition-opacity"
+                href="../decorador_de_sonhos_-_novas_cores_2/code.html" style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">palette</span>
+                <p class="text-[8px] font-bold tracking-tighter text-[#0075bb] -mt-1 uppercase">Decorador</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 hover:text-primary transition-opacity"
+                href="../catálogo_de_indicações_-_cores_personalizadas/code.html"
+                style="color: rgba(0, 117, 187, 0.5);">
+                <span class="material-symbols-outlined">person</span>
+                <p class="text-[8px] font-bold tracking-tighter text-[#0075bb] -mt-1 uppercase">Perfil</p>
+            </a>
+        </div>
+    </div>
+    <!-- Background Elements for aesthetics -->
+</body>
+
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Scrapbook - Premium Wedding App</title>
+  <!-- BEGIN: External Resources -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;family=Inter:wght@300;400;500&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <!-- END: External Resources -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'wedding-bg': '#E8E4D6',
+            'wedding-accent': '#0075bb',
+            'wedding-text': '#0075bb',
+            'wedding-card': '#0075bb',
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style data-purpose="custom-typography">
+    /* Refined editorial typography tweaks */
+    h1 {
+      letter-spacing: -0.02em;
+    }
+
+    .feed-caption {
+      line-height: 1.6;
+    }
+
+    .nav-icon-active {
+      filter: drop-shadow(0 0 2px rgba(17, 17, 132, 0.5));
+    }
+  </style>
+</head>
+
+<body class="bg-wedding-bg font-sans text-stone-800 antialiased">
+  <!-- BEGIN: Header Section -->
+  <header class="sticky top-0 z-50 bg-wedding-bg/90 backdrop-blur-md px-6 py-8" data-purpose="main-header">
+    <div class="flex justify-between items-end">
+      <div>
+        <h1 class="font-serif italic text-4xl" style="color: #0075bb;">Catálogo de Indicações</h1>
+        <p class="text-wedding-text uppercase tracking-widest text-[10px] mt-1 font-medium" style="color: #0075bb;">
+          Curated Inspirations</p>
+      </div>
+      <button aria-label="Search" class="p-2 border border-wedding-accent/20 rounded-full"
+        style="border-color: rgba(17, 17, 132, 0.2);">
+        <svg class="h-5 w-5 text-wedding-accent" fill="none" stroke="currentColor" style="color: #0075bb;"
+          viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" stroke-linecap="round" stroke-linejoin="round"
+            stroke-width="1.5"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <!-- END: Header Section -->
+  <!-- BEGIN: Main Feed Content -->
+  <main class="px-4 pb-32 space-y-12" data-purpose="social-feed">
+    <!-- BEGIN: Feed Post 1 - Bridal Fashion -->
+    <article class="flex flex-col group" data-purpose="feed-post-card"
+      style="background-color: #ffeaea; padding: 1rem; border-radius: 0.5rem;">
+      <div class="relative overflow-hidden rounded-sm shadow-sm aspect-[4/5] bg-wedding-card/10">
+        <!-- Mockup for Bridal Fashion Image -->
+        <img alt="Elegant Bridal Gown Detail" class="w-full h-full object-cover"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2YgNtIEZqKHWmyhSnJbdUcFV-QDAaTbEO_xOXB1HAYetGw5sW8-w8lu2_vpCAv3WRgG7c7JrXkOJOXvIpxIa0Iqn7nnB0lQpHEXB18TWfOLgXWU2OmcUKln3MURnmRjyUhtOnguXtkx05y1FX6AR46yOK6Q7Exwfdtg1-EF2jc-_jNlHZX6zI8gA9aD4-8me2-yyT1OC0utXCxpUKjHIeSPXxlSh0wFQbzBNQ6Y2ILoh_kIlWA64uvkK_mgdWH8zjUcuIHvX6-tqy" />
+        <!-- Subtle Overlay UI -->
+        <div class="absolute bottom-4 right-4 flex flex-col gap-4 opacity-80">
+          <button class="bg-white/30 backdrop-blur-md p-2 rounded-full hover:bg-white/50 transition-colors">
+            <svg class="h-5 w-5 text-wedding-accent fill-wedding-accent" stroke="currentColor" stroke-width="0"
+              style="fill: #0075bb;" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z">
+              </path>
+            </svg>
+          </button>
+          <button class="bg-white/30 backdrop-blur-md p-2 rounded-full hover:bg-white/50 transition-colors">
+            <svg class="h-5 w-5 text-wedding-accent" fill="none" stroke="currentColor" style="color: #0075bb;"
+              viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="mt-4 px-2">
+        <h3 class="font-serif text-lg text-stone-700 leading-tight" style="color: #0075bb;">The Ethereal Bride</h3>
+        <p class="text-wedding-text text-sm font-light mt-1 feed-caption" style="color: #0075bb;">Silk organza with
+          hand-sewn pearls. A modern take on heritage elegance.</p>
+        <div class="mt-2 flex items-center gap-2">
+          <span class="text-[10px] uppercase tracking-widest text-wedding-accent font-semibold"
+            style="color: #0075bb;">Moodboard: Ivory Dream</span>
+        </div>
+      </div>
+    </article>
+    <!-- END: Feed Post 1 -->
+    <!-- BEGIN: Feed Post 2 - Floral/Decor -->
+    <article class="flex flex-col group" data-purpose="feed-post-card"
+      style="background-color: #ffeaea; padding: 1rem; border-radius: 0.5rem;">
+      <div class="relative overflow-hidden rounded-sm shadow-sm aspect-[1/1] bg-wedding-card/10">
+        <!-- Mockup for Floral Arrangement -->
+        <img alt="Lush floral centerpieces" class="w-full h-full object-cover"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoFRmblq02OTbUVoLQAMgxszPeEF7XqN4rf_vBDAD373qey-gi4whkKNvRIJS-3I7p58cAwVmO8-_y2ekafyis15uvNpreSpDug0dQm8LTr-8XsjBt0xpR5BGq0cfeUscHSwJfZMtJA51PK_u5xbEV5ALNwxZuVcUGsm2RLXu7vmRJuthiJXJ3BHKXD4fDW6brvuE0ua46dFGQIGKdFzX0S6vsr1X4XGPZgfNXyPihejqU1QHAxGQ_7XGCcfK6DkMsx0K88jfJQM9I" />
+        <div class="absolute top-4 left-4">
+          <span
+            class="bg-wedding-card text-white text-[9px] px-2 py-1 uppercase tracking-widest rounded-full font-medium"
+            style="color: #0075bb;">New Arrival</span>
+        </div>
+        <div class="absolute bottom-4 right-4 flex flex-col gap-4 opacity-80">
+          <button class="bg-white/30 backdrop-blur-md p-2 rounded-full hover:bg-white/50 transition-colors">
+            <svg class="h-5 w-5 text-wedding-accent" fill="none" stroke="currentColor" style="color: #0075bb;"
+              viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="mt-4 px-2">
+        <h3 class="font-serif text-lg text-stone-700 leading-tight" style="color: #0075bb;">Wild Romance</h3>
+        <p class="text-wedding-text text-sm font-light mt-1 feed-caption" style="color: #0075bb;">Tuscan-inspired
+          tablescapes featuring dried lavender and olive branches.</p>
+        <div class="mt-2 flex items-center gap-2">
+          <span class="text-[10px] uppercase tracking-widest text-wedding-accent font-semibold"
+            style="color: #0075bb;">Moodboard: Summer in Italy</span>
+        </div>
+      </div>
+    </article>
+    <!-- END: Feed Post 2 -->
+    <!-- BEGIN: Feed Post 3 - Elegant Decor -->
+    <article class="flex flex-col group" data-purpose="feed-post-card"
+      style="background-color: #ffeaea; padding: 1rem; border-radius: 0.5rem;">
+      <div class="relative overflow-hidden rounded-sm shadow-sm aspect-[4/5] bg-wedding-card/10">
+        <!-- Mockup for Reception Decor -->
+        <img alt="Elegant Reception Setting" class="w-full h-full object-cover"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuCevnjIGaUDmc-qthGmFSH0ZjE9fwrySUEgru_NQ6zmcdZKhj5jiSei-GJfi_BKgzxQkwmbQbuNbKE0p9azG4cLSU2GZu7dqGel3QdTGxxEUgWO2BuHYM_tFhAotlQjkISZM_Ie8n7gStHJikkU9MtCuQenF5AKnrUGWUWmcVSwGkzKFwe3rN4F8eijXk1GMdYQjTMAEP8iPpQ4avOOzhRTIic-4NGIEuEestkpvE4nt4eIXR85bnhnnbFQOOn74jFJq6YEX3IZeQ14" />
+        <div class="absolute bottom-4 right-4 flex flex-col gap-4 opacity-80">
+          <button class="bg-white/30 backdrop-blur-md p-2 rounded-full hover:bg-white/50 transition-colors">
+            <svg class="h-5 w-5 text-wedding-accent" fill="none" stroke="currentColor" style="color: #0075bb;"
+              viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="mt-4 px-2">
+        <h3 class="font-serif text-lg text-stone-700 leading-tight" style="color: #0075bb;">Gilded Minimalism</h3>
+        <p class="text-wedding-text text-sm font-light mt-1 feed-caption" style="color: #0075bb;">Minimal crystal
+          glassware paired with gold-leaf accents for a quiet luxury feel.</p>
+      </div>
+    </article>
+    <!-- END: Feed Post 3 -->
+  </main>
+  <!-- END: Main Feed Content -->
+  <!-- BEGIN: Bottom Navigation Bar -->
+  <nav
+    class="fixed bottom-0 left-0 right-0 bg-white/80 backdrop-blur-xl border-t border-wedding-accent/10 px-2 pt-4 pb-8 z-50">
+    <div class="max-w-md mx-auto flex justify-around items-center">
+      <a class="flex flex-col items-center gap-1 text-stone-400 hover:text-wedding-accent transition-colors"
+        href="../moodboard_interativo_com_perguntas_visuais/code.html" style="color: rgba(0, 117, 187, 0.5);">
+        <span class="material-symbols-outlined">book</span>
+        <span class="text-[8px] font-bold uppercase tracking-widest">Moodboard</span>
+      </a>
+      <a class="flex flex-col items-center gap-1 text-stone-400 hover:text-wedding-accent transition-colors"
+        href="../home_miga_-_novas_cores/code.html" style="color: rgba(0, 117, 187, 0.5);">
+        <span class="material-symbols-outlined">home</span>
+        <span class="text-[8px] font-bold uppercase tracking-widest">Início</span>
+      </a>
+      <a class="flex flex-col items-center gap-1 text-stone-400 hover:text-wedding-accent transition-colors"
+        href="../provador_mágico_-_fundo_e8e4d6/code.html" style="color: rgba(0, 117, 187, 0.5);">
+        <span class="material-symbols-outlined">checkroom</span>
+        <span class="text-[8px] font-bold uppercase tracking-widest">Provador</span>
+      </a>
+      <a class="flex flex-col items-center gap-1 text-stone-400 hover:text-wedding-accent transition-colors"
+        href="../chat_miga_-_sem_opções_rápidas/code.html" style="color: rgba(0, 117, 187, 0.5);">
+        <span class="material-symbols-outlined">chat</span>
+        <span class="text-[8px] font-bold uppercase tracking-widest">Chat</span>
+      </a>
+      <a class="flex flex-col items-center gap-1 text-stone-400 hover:text-wedding-accent transition-colors"
+        href="../decorador_de_sonhos_-_novas_cores_2/code.html" style="color: rgba(0, 117, 187, 0.5);">
+        <span class="material-symbols-outlined">palette</span>
+        <span class="text-[8px] font-bold uppercase tracking-widest">Decorador</span>
+      </a>
+      <a class="flex flex-col items-center gap-1 text-wedding-accent"
+        href="../catálogo_de_indicações_-_cores_personalizadas/code.html" style="color: #0075bb;">
+        <span class="material-symbols-outlined fill-1">person</span>
+        <span class="text-[8px] font-bold uppercase tracking-widest">Perfil</span>
+      </a>
+    </div>
+  </nav>
+  <!-- END: Bottom Navigation Bar -->
+</body>
+
+</html>

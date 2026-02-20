@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Miga - Decorador de Sonhos</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0075bb",
+                        "accent": "#fab399",
+                        "background-light": "#E8E4D6",
+                        "background-dark": "#211116",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }</script>
+    <style>
+        .scrapbook-bg {
+            background-size: 24px 24px
+        }
+
+        .washi-tape {
+            background: #ffeaea;
+            backdrop-filter: blur(2px);
+            transform: rotate(-2deg);
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05)
+        }
+
+        .paper-texture {
+            background-color: #ffeaea;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuA5oJdgFTKyS1w-PA0ykK7e5H4eYH8P3Y1BWMxBX3pSxSQM4a9xx1gYMgmUve4vPSfdglpr4iNNfMu794RfwiwkQcwNWrFaFODqijgNwYP9U6cA_x7il4ZG8EHUccNxEQiz6uS9gvMyz6y2tgreWjGR17CWXdFs16EZ8aIAJ_-nVQeHsMm-Qunq_pMpdI-TgHzquszFvPFOw_y42i1g6bRFhCVL5n_0Sgju9sxrvOm0R3ZTMmHQ706layxcJ0bTlJ4JK465xyBbePEL)
+        }
+    </style>
+    <style>
+        .scrapbook-bg {
+            background-size: 24px 24px
+        }
+
+        .washi-tape {
+            background: #ffeaea;
+            backdrop-filter: blur(2px);
+            transform: rotate(-2deg);
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05)
+        }
+
+        .paper-texture {
+            background-color: #ffeaea;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuA5oJdgFTKyS1w-PA0ykK7e5H4eYH8P3Y1BWMxBX3pSxSQM4a9xx1gYMgmUve4vPSfdglpr4iNNfMu794RfwiwkQcwNWrFaFODqijgNwYP9U6cA_x7il4ZG8EHUccNxEQiz6uS9gvMyz6y2tgreWjGR17CWXdFs16EZ8aIAJ_-nVQeHsMm-Qunq_pMpdI-TgHzquszFvPFOw_y42i1g6bRFhCVL5n_0Sgju9sxrvOm0R3ZTMmHQ706layxcJ0bTlJ4JK465xyBbePEL)
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-primary min-h-screen scrapbook-bg">
+    <!-- Top Header -->
+    <header
+        class="flex items-center justify-between p-4 backdrop-blur-md sticky top-0 z-50 border-b border-primary/10 bg-background-light/80">
+        <div class="flex items-center gap-2">
+            <div class="bg-primary text-white p-1.5 rounded-lg shadow-sm">
+                <span class="material-symbols-outlined text-xl">auto_awesome</span>
+            </div>
+            <h1 class="text-xl font-800 tracking-tight text-primary">Miga</h1>
+        </div>
+        <div class="flex items-center gap-3">
+            <button class="p-2 text-primary/80 hover:bg-primary/5 rounded-full transition-colors">
+                <span class="material-symbols-outlined">favorite</span>
+            </button>
+            <button class="p-2 text-primary/80 hover:bg-primary/5 rounded-full transition-colors">
+                <span class="material-symbols-outlined">more_vert</span>
+            </button>
+        </div>
+    </header>
+    <main class="max-w-md mx-auto pb-24">
+        <!-- Title Section -->
+        <div class="px-6 pt-8 pb-4 relative">
+            <div class="washi-tape absolute -top-2 left-6 px-4 py-1 z-10">
+                <span class="text-[10px] uppercase tracking-widest font-bold text-primary">Studio Criativo</span>
+            </div>
+            <h2 class="text-3xl font-800 leading-tight text-primary">Decorador de <br /><span
+                    class="text-primary underline decoration-wavy decoration-primary/50">Sonhos</span></h2>
+            <p class="text-sm text-primary/60 mt-2 font-medium">Visualize o seu evento perfeito com IA</p>
+            <!-- Sticker Decor -->
+            <span
+                class="material-symbols-outlined absolute right-8 top-12 text-4xl text-primary/20 rotate-12 select-none">temp_preferences_custom</span>
+        </div>
+        <!-- Main Display Canvas -->
+        <div class="px-4 mt-4">
+            <div class="paper-texture p-3 rounded-xl shadow-xl border border-primary/5 relative transform rotate-1">
+                <!-- Decorative Tape -->
+                <div
+                    class="absolute -top-3 left-1/2 -translate-x-1/2 w-24 h-6 rotate-1 mix-blend-multiply border-x border-primary/10">
+                </div>
+                <div class="aspect-[4/5] w-full rounded-lg overflow-hidden bg-background-light relative group">
+                    <img class="w-full h-full object-cover"
+                        data-alt="Beautifully decorated wedding hall with boho rustic style and warm lighting"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqXEsxlqd5vWPN1mxWOlozP7ZZGdmqE40R5K8mS6mt5k890AkNp6fY80PDNjZqRTzUpTwavQfOhwmnni-fZyziTFanZcu7zQb79R3M9lMjksNrL8NMoHgThNN-X6rfe0QiViofNwxm_p1tW2YqrOpkM2s8HeRYCRHgBIWOkeOgwv7p6T2S8LrT9iFYepp6o7rseCR2LS5gYR4EhTibp3keBEBvrWbiSithvJBOq1UkkX4jWmJBj6puuo-rZ4nx2tumAH24k1TXSFu_" />
+                    <!-- Sticker Overlays -->
+                    <div class="absolute top-4 right-4 bg-white/90 p-2 rounded-full shadow-lg transform rotate-12">
+                        <span class="material-symbols-outlined text-primary">auto_fix_high</span>
+                    </div>
+                    <!-- Progress Bar Overlay (Simulated) -->
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+                        <p class="text-white text-xs font-semibold">Renderizando detalhes mágicos...</p>
+                        <div class="w-full h-1 bg-white/30 mt-2 rounded-full overflow-hidden">
+                            <div class="w-2/3 h-full bg-primary"></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Hand-drawn style Caption -->
+                <div class="mt-4 px-2 pb-2">
+                    <p class="text-sm font-medium italic flex items-center gap-2 text-primary">
+                        <span class="material-symbols-outlined text-sm">edit</span>
+                        Visualização: Jardim Encantado
+                    </p>
+                </div>
+            </div>
+        </div>
+        <!-- Theme Selection Carousel -->
+        <section class="mt-12">
+            <div class="px-6 flex justify-between items-center mb-4">
+                <h3 class="font-bold text-lg text-primary">Escolha seu Estilo</h3>
+                <span class="material-symbols-outlined text-primary/40">draw</span>
+            </div>
+            <div class="flex gap-4 overflow-x-auto px-6 pb-6 no-scrollbar">
+                <!-- Rustic -->
+                <button class="flex-shrink-0 w-32 group">
+                    <div
+                        class="aspect-square rounded-xl overflow-hidden mb-2 border-4 border-white shadow-md group-focus:border-primary group-focus:scale-105 transition-all relative">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Rustic outdoor wedding decoration with wood and flowers"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFX34j3-V8_DS2HwX5QmjPyTpo_B-3_qr8n2fPbQQAwuP-r_6G74DdgthVveViKE3MINTRYPt9k2qHtHMXBLyn-hqKOChvJ68CLhNCvRvOYUFetfG8FgxCjlbhGbJWMg5Y2gWP_lKvW_TYepn43yCqhMY9gyJJotKlWQmC_O3e_JujFynnkpz1YM6LpSDXchsLnRCU9hQHNqiqRUZTzfOG0ssGXWWO-BQvcq1f4XMJoY66XDeRZ3_cinK1kd5kHdnaz4xh17xKl9Zk" />
+                        <div class="absolute inset-0 bg-primary/10 group-focus:bg-transparent"></div>
+                    </div>
+                    <p class="text-xs font-bold text-center text-primary">Rústico</p>
+                </button>
+                <!-- Classic -->
+                <button class="flex-shrink-0 w-32 group">
+                    <div
+                        class="aspect-square rounded-xl overflow-hidden mb-2 border-4 border-white shadow-md group-focus:border-primary group-focus:scale-105 transition-all relative">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Classic elegant ballroom decoration with chandeliers"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhYuJFfBeJ9cx4C9Q_NcfjAE9Q69OkJLSIDn-G37UF00R_4wc7rVwtCCScil8IjbrjUIrmmGXl8-vd2QXuJu-s31CkVs4IX7tFqw8BEDtS2BdKHJuUviHdMtiLWasuawhSXGoYkc9jcxiIixretaHVNNBbDuQTVYaEZjKxMVvoNQvvsZd4VKx2l2A1-NCI-RMs3QF8tfyyVY60N1MdAWzpwd9g9_reMYsoUjyovLmN0dPebs594B2CZEAbGZuiMjxrYDIyGD4t3bG5" />
+                        <div class="absolute inset-0 bg-primary/10 group-focus:bg-transparent"></div>
+                    </div>
+                    <p class="text-xs font-bold text-center text-primary">Clássico</p>
+                </button>
+                <!-- Boho -->
+                <button class="flex-shrink-0 w-32 group">
+                    <div
+                        class="aspect-square rounded-xl overflow-hidden mb-2 border-4 border-primary shadow-md scale-105 transition-all relative">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Bohemian style event decor with macrame and pampas grass"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUhH6IhNk0X31kKra_raML6KW6B9GH5lmQKr1HnpYkKBCLqGI7g6FpAf-M6zo-HKbOsO-Yvc6cwWidse0Hc8Nd08dE0-x4JcLTVwd69D649ueUz6KLUTK4gwcAAKDfCeEz1pyc54QbYHqpjH5e1zMIMyIz-6BgnzmN_aJ6RDiIFcAOocsVfS76pR9h27RW0YN5SRW8SfPZFerqd0hTZcoKFcCy82tl8bLU4F3v94mcF5sso_icbS4yQ7m9OvONI_60MBEv5GpYM5s2" />
+                        <div class="absolute top-1 right-1 bg-primary text-white p-0.5 rounded-full">
+                            <span class="material-symbols-outlined text-[12px] block">check</span>
+                        </div>
+                    </div>
+                    <p class="text-xs font-bold text-center text-primary">Boho Chic</p>
+                </button>
+                <!-- Modern -->
+                <button class="flex-shrink-0 w-32 group">
+                    <div
+                        class="aspect-square rounded-xl overflow-hidden mb-2 border-4 border-white shadow-md group-focus:border-primary group-focus:scale-105 transition-all relative">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Modern minimalist event space with neon lights and clean lines"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDILG6ziv58bStvKrU85kkcH5UUS4ESvQ_pUfTngFktwoLBEqaeWeBw9iX5TG7LcOlnZYXt6mkeVo__afoGdz5xrN_JSgUACAwzEnpMQvxisRhX0K10vc_l0EjVMggStgCYWJa-hkHckiDB9UKzJkq3pNxYMyYkKJONndkZa1Xdh5qbl3M77TUnAL9effBQgAe5khv0-kwSuLpCin-rzC9KwmV2wmMB3cgMIIhPIOuIjJw6Or_pT3t3QNG4stI-IuDNTkQ-Je6HxsEL" />
+                        <div class="absolute inset-0 bg-primary/10 group-focus:bg-transparent"></div>
+                    </div>
+                    <p class="text-xs font-bold text-center text-primary">Moderno</p>
+                </button>
+            </div>
+        </section>
+        <!-- Generate Button Section -->
+        <div class="px-6 mt-4">
+            <button
+                class="w-full bg-primary text-white py-4 rounded-xl font-bold text-lg shadow-lg shadow-primary/30 flex items-center justify-center gap-3 active:scale-95 transition-transform">
+                <span class="material-symbols-outlined">magic_button</span>
+                Gerar Magia
+            </button>
+            <p class="text-center text-[10px] text-primary/40 mt-4 uppercase tracking-[0.2em] font-bold">Inspirado nos
+                seus sonhos</p>
+        </div>
+    </main>
+    <!-- Bottom Navigation Bar -->
+    <nav
+        class="fixed bottom-0 left-0 right-0 border-t border-primary/10 px-2 pb-6 pt-3 flex justify-around items-center z-50 bg-background-light">
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../moodboard_interativo_com_perguntas_visuais/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">book</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Moodboard</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../home_miga_-_novas_cores/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Início</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../provador_mágico_-_fundo_e8e4d6/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">checkroom</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Provador</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../chat_miga_-_sem_opções_rápidas/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">chat</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Chat</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-primary" href="../decorador_de_sonhos_-_novas_cores_2/code.html"
+            style="color: #0075bb;">
+            <span class="material-symbols-outlined fill-1">palette</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Decorador</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../catálogo_de_indicações_-_cores_personalizadas/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">person</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Perfil</span>
+        </a>
+    </nav>
+    <!-- Floating Doodle Elements -->
+    <div class="fixed top-32 -left-4 pointer-events-none opacity-20 rotate-12 select-none">
+        <span class="material-symbols-outlined text-6xl text-primary">spa</span>
+    </div>
+    <div class="fixed bottom-32 -right-4 pointer-events-none opacity-20 -rotate-12 select-none">
+        <span class="material-symbols-outlined text-7xl text-primary">celebration</span>
+    </div>
+    <style>
+        .scrapbook-bg {
+            background-size: 24px 24px
+        }
+
+        .washi-tape {
+            background: #ffeaea;
+            backdrop-filter: blur(2px);
+            transform: rotate(-2deg);
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.05)
+        }
+
+        .paper-texture {
+            background-color: #ffeaea;
+            background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuA5oJdgFTKyS1w-PA0ykK7e5H4eYH8P3Y1BWMxBX3pSxSQM4a9xx1gYMgmUve4vPSfdglpr4iNNfMu794RfwiwkQcwNWrFaFODqijgNwYP9U6cA_x7il4ZG8EHUccNxEQiz6uS9gvMyz6y2tgreWjGR17CWXdFs16EZ8aIAJ_-nVQeHsMm-Qunq_pMpdI-TgHzquszFvPFOw_y42i1g6bRFhCVL5n_0Sgju9sxrvOm0R3ZTMmHQ706layxcJ0bTlJ4JK465xyBbePEL)
+        }
+    </style>
+</body>
+
+</html>

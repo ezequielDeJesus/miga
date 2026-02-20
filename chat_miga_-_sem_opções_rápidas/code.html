@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Chat com a Miga - Planejadora de Casamentos</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0075bb",
+                        "user-bubble": "#ffffff",
+                        "user-text": "#c08081",
+                        "miga-bubble": "#e1f5fe",
+                        "miga-text": "#001f3f",
+                        "background-custom": "#E8E4D6",
+                        "text-custom": "#0075bb",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .scrapbook-bg {
+            background-image: radial-gradient(#eb477e22 1px, transparent 1px);
+            background-size: 20px 20px;
+        }
+
+        .chat-bubble-miga {
+            box-shadow: 2px 2px 0px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="dark:bg-background-dark min-h-screen flex flex-col bg-[#E8E4D6] text-[#0075bb]">
+    <!-- TopAppBar -->
+    <header
+        class="sticky top-0 z-50 bg-[#E8E4D6]/80 backdrop-blur-md border-b border-[#0075bb]/20 px-4 py-3 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <div class="relative">
+                <div
+                    class="w-12 h-12 rounded-full bg-primary/20 overflow-hidden border-2 border-primary/30 flex items-center justify-center">
+                    <img alt="Miga Profile" class="w-full h-full object-cover"
+                        data-alt="Friendly smiling woman wearing a stylish hat"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAaXlKw2gH7ccpXA4HxldNsq7S5cBLPKSHQ7P7-g1q0t2qCasDi6ncvrOx_lsyQR3h2SOUlhr-3VCulmwLULxq8gZw6Dt7VhSj_Xp6_wHfqWS5TVb8_5cs45W3-JvoL3RWg_bNMX-CdVJJbnsuP6EbIEhnjy_AczAobEqu85b8RTJ14DzepVdbgvUcm6AvAc-kk4UQcJnlP1U-MwxR0Y-AAxvnuGDHzhmRwRigjX8E18SeDgUCYQ8w5G-GQP2M2R2EVmgCQ598wf1r" />
+                </div>
+                <div class="absolute bottom-0 right-0 w-3 h-3 bg-green-500 border-2 border-white rounded-full"></div>
+            </div>
+            <div>
+                <h1 class="dark:text-white font-bold text-lg leading-tight text-[#0075bb]">Miga</h1>
+                <p class="text-[#0075bb] text-xs font-semibold flex items-center gap-1">
+                    <span class="material-symbols-outlined text-[14px] text-[#0075bb]">magic_button</span>
+                    Expert Wedding Planner
+                </p>
+            </div>
+        </div>
+        <div class="flex gap-2">
+            <button
+                class="p-2 dark:text-white hover:bg-primary/10 rounded-full transition-colors text-[#0075bb] border border-[#0075bb]/20">
+                <span class="material-symbols-outlined">call</span>
+            </button>
+            <button
+                class="p-2 dark:text-white hover:bg-primary/10 rounded-full transition-colors text-[#0075bb] border border-[#0075bb]/20">
+                <span class="material-symbols-outlined">more_vert</span>
+            </button>
+        </div>
+    </header>
+    <!-- Chat Timeline -->
+    <main class="flex-1 overflow-y-auto scrapbook-bg p-4 space-y-6">
+        <!-- Date Marker -->
+        <div class="flex justify-center">
+            <span
+                class="bg-[#fab399]/20 px-3 py-1 rounded-full text-[11px] font-bold text-[#0075bb] uppercase tracking-widest">Hoje</span>
+        </div>
+        <!-- Miga's Message -->
+        <div class="flex items-end gap-2 max-w-[85%]">
+            <div class="w-8 h-8 rounded-full bg-primary/20 shrink-0 overflow-hidden">
+                <img alt="Miga Small Profile" class="w-full h-full object-cover"
+                    data-alt="Close up of a friendly wedding planner"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBa69bWY36r_L7Q2Kc3nigk2SN0ODGQOY_vjofWpINZqMPb_YrVsknPD-H_bIZjb6ZjWK2c46PXRN4j__yOG76yottKpe1re8a3RPi596VIOKuiWYtGFK_wdR40lfaktHwbWDpYVP-ZsIPcZQ3kPRIV5FubMYgg_FPFbv27CSwukWQGKa2J-ROPXZY1CWPDF-KqL-fG0Q0x2S2vcLkGpAG-afSW6WBH90Ijtg6Z61X01mdENKLvBCgUOEn8Ize7cEPuljvexkNL5EjG" />
+            </div>
+            <div class="flex flex-col gap-1">
+                <div
+                    class="chat-bubble-miga p-4 rounded-2xl rounded-bl-none leading-relaxed text-[15px] border border-[#0075bb]/10 bg-[#e1f5fe] text-[#001f3f]">
+                    Oi, amiga! 💍✨ Pronta para transformar seus sonhos no casamento mais lindo de todos? Por onde você
+                    quer começar hoje?
+                </div>
+                <span class="text-[10px] text-zinc-400 ml-1">10:42</span>
+            </div>
+        </div>
+        <!-- User's Message -->
+        <div class="flex flex-col items-end gap-1 ml-auto max-w-[85%]">
+            <div
+                class="p-4 rounded-2xl rounded-br-none leading-relaxed text-[15px] shadow-sm border border-[#0075bb]/10 bg-white text-[#c08081]">
+                Oi, Miga! Estou super ansiosa. Queria muito ver algumas referências de decoração boho-chic. Você tem
+                algo? 🌸
+            </div>
+            <div class="flex items-center gap-1 mr-1">
+                <span class="text-[10px] text-zinc-400">10:45</span>
+                <span class="material-symbols-outlined text-[14px] text-[#0075bb]">done_all</span>
+            </div>
+        </div>
+        <!-- Miga's Interactive Message -->
+        <div class="flex items-end gap-2 max-w-[85%]">
+            <div class="w-8 h-8 rounded-full bg-primary/20 shrink-0 overflow-hidden">
+                <img alt="Miga Small Profile" class="w-full h-full object-cover"
+                    data-alt="Profile of the wedding expert"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX7z_TQDdg1noTqObjToFlmWr_krfsK_vpFFgKaqWt5ipFJlYJBai7gqTsCvR8FgxoeHC5R7KROEBKA_ufz8gXxh_y0IOTqhGs-cBY1HnjDmVQNgfZx-7FpEm9Kdo0GbEgWpwpolY2mKhGLD_ct-d4ALr2AN34gpDF1kI4dG2zZuPawqYztTJp92gyxi8IwPLdnKVAd4xbod215ULNqcURIaUMFlRSNjsJNg81IhvmCL64JTFHunb8CbfKDsIYeLw1rl6wxhtyMIF8" />
+            </div>
+            <div class="flex flex-col gap-2">
+                <div
+                    class="chat-bubble-miga p-4 rounded-2xl rounded-bl-none leading-relaxed text-[15px] border border-[#0075bb]/10 bg-[#e1f5fe] text-[#001f3f]">
+                    Com certeza! Separei este moodboard que é a sua cara. O que acha dessa paleta de cores?
+                </div>
+                <div
+                    class="rounded-xl overflow-hidden border-4 border-white dark:border-zinc-800 shadow-md transform -rotate-1">
+                    <img alt="Wedding Decor Inspiration" class="w-full h-48 object-cover"
+                        data-alt="Boho chic wedding decor with flowers and wood"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBM-wVncx421D976R3t9TV5dUGig3758cMgQzYdgDbl9CT3InKlwE20onYVP1vJyp6Dh4uGaH-TiVwEV5j6m6Fuf6ih-jFDqmMkJHuhB1Npi5TzJ3R_FrMiVtcTIWxwOw0xRGjGtrKFkYQotKb7lQDJaRxBKCvJxLjBYgJbgu1JTWYriw8YUdP6W_GtmnT7rdtI1eIEjjtgww1l1EImsXArN-OLjihFl05pI1Dbfov0S_tLZRhGWalZWHeefzXe4AZhcFZ0iK3lkF5D" />
+                </div>
+                <span class="text-[10px] text-zinc-400 ml-1">10:46</span>
+            </div>
+        </div>
+        <!-- Typing Indicator -->
+        <div class="flex items-center gap-2 text-[#0075bb]">
+            <div
+                class="w-8 h-8 rounded-full bg-[#fab399]/20 flex items-center justify-center border border-[#0075bb]/20">
+                <span class="material-symbols-outlined text-[18px]">edit</span>
+            </div>
+            <p class="text-xs text-[#0075bb]/70 font-medium italic">Miga está digitando...</p>
+        </div>
+    </main>
+    <!-- Bottom Action Bar & Input -->
+    <footer class="bg-[#E8E4D6] p-4 border-t border-[#0075bb]/10 pb-28">
+        <!-- Quick Action Chips -->
+
+        <!-- Text Input Area -->
+        <div class="flex items-center gap-2 bg-white/50 p-2 rounded-2xl border border-[#0075bb]/30">
+            <button class="p-2 text-primary hover:bg-white dark:hover:bg-zinc-700 rounded-full transition-colors">
+                <span class="material-symbols-outlined text-[#0075bb]">add_circle</span>
+            </button>
+            <input
+                class="flex-1 bg-transparent border-none focus:ring-0 text-sm placeholder:text-[#0075bb]/50 text-[#0075bb]"
+                placeholder="Mensagem para a Miga..." type="text" />
+            <button class="p-2 text-zinc-400 hover:text-primary transition-colors">
+                <span class="material-symbols-outlined text-[#0075bb]">mood</span>
+            </button>
+            <button
+                class="w-10 h-10 bg-[#0075bb] text-white rounded-xl flex items-center justify-center shadow-lg shadow-[#0075bb]/20 hover:scale-105 transition-transform active:scale-95">
+                <span class="material-symbols-outlined text-white">send</span>
+            </button>
+        </div>
+    </footer>
+    <!-- Bottom Navigation Bar -->
+    <nav
+        class="fixed bottom-0 left-0 right-0 bg-[#E8E4D6]/90 backdrop-blur-md border-t border-[#0075bb]/10 flex justify-around items-center px-2 pb-6 pt-3 z-50">
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../moodboard_interativo_com_perguntas_visuais/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">book</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Moodboard</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../home_miga_-_novas_cores/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">home</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Início</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../provador_mágico_-_fundo_e8e4d6/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">checkroom</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Provador</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-primary" href="../chat_miga_-_sem_opções_rápidas/code.html"
+            style="color: #0075bb;">
+            <span class="material-symbols-outlined fill-1">chat</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Chat</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../decorador_de_sonhos_-_novas_cores_2/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">palette</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Decorador</span>
+        </a>
+        <a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors"
+            href="../catálogo_de_indicações_-_cores_personalizadas/code.html" style="color: rgba(0, 117, 187, 0.5);">
+            <span class="material-symbols-outlined">person</span>
+            <span class="text-[8px] font-bold uppercase tracking-tighter">Perfil</span>
+        </a>
+    </nav>
+    <style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            /* IE and Edge */
+            scrollbar-width: none;
+            /* Firefox */
+        }
+    </style>
+</body>
+
+</html>

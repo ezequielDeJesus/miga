@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html class="light" lang="pt-br"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Miga - Moodboard Branding</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0075bb",
+                        "background-light": "#E8E4D6",
+                        "background-dark": "#1a2a35",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "serif-italic": ["Playfair Display", "serif"],
+                        "wide-sans": ["system-ui", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }</script>
+<style>
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        /* We use group-hover for desktop and a potential JS/active class for mobile, 
+           but per instructions no JS, so we'll rely on hover/active states */
+        .group:hover .flip-card-inner, .group:active .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 0.75rem;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+        .wide-sans-heading {
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            font-weight: 900;
+            transform: scaleX(1.2);
+            display: inline-block;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="dark:bg-background-dark font-display dark:text-slate-100 min-h-screen flex flex-col" style="background-color: #E8E4D6; color: #0075bb;">
+<!-- Top Navigation Bar (Header) -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 flex items-center justify-between">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100" style="color: #0075bb;">arrow_back</span>
+</button>
+<div class="flex-1 flex justify-center">
+<span class="text-primary font-bold tracking-widest text-sm" style="color: #0075bb;">MIGA</span>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-100" style="color: #0075bb;">more_horiz</span>
+</button>
+</header>
+<!-- Content Area -->
+<main class="flex-1 overflow-y-auto pb-24">
+<!-- Editorial Header Section -->
+<section class="text-center pt-8 pb-10 px-6">
+<h2 class="font-serif-italic italic text-5xl md:text-6xl dark:text-slate-200 mb-1" style="color: #0075bb;">Moodboard</h2>
+<div class="overflow-hidden">
+<h1 class="wide-sans-heading text-4xl md:text-5xl dark:text-slate-100" style="color: #0075bb;">BRANDING</h1>
+</div>
+<div class="w-12 h-1 bg-primary mx-auto mt-6 rounded-full opacity-60" style="background-color: #0075bb;"></div>
+<p class="mt-6 dark:text-slate-400 text-sm tracking-wide max-w-xs mx-auto" style="color: #0075bb;">
+                Inspire-se e defina cada detalhe estético do seu grande dia através das nossas curadorias.
+            </p>
+</section>
+<!-- Interactive Grid -->
+<section class="px-4 grid grid-cols-2 gap-4 max-w-3xl mx-auto pb-10"><!-- Card 1 - Tall -->
+<div class="group perspective-1000 aspect-[3/5] cursor-pointer">
+<div class="flip-card-inner">
+<div class="flip-card-front dark:bg-slate-800 overflow-hidden shadow-lg" style="background-color: #ffeaea;">
+<img class="w-full h-full object-cover" data-alt="Editorial wedding bouquet with pastel flowers" src="{{DATA:IMAGE:IMAGE_1}}"/>
+</div>
+<div class="flip-card-back bg-primary flex flex-col items-center justify-center p-6 text-center shadow-lg" style="background-color: #0075bb;">
+<span class="material-symbols-outlined text-white/50 mb-4 scale-125">local_florist</span>
+<p class="text-white font-semibold text-lg leading-snug">Qual imagem mais combina com o seu casamento?</p>
+<button class="mt-6 px-4 py-2 bg-white/20 rounded-full text-white text-xs font-bold uppercase tracking-widest hover:bg-white/30 transition-colors">Responder</button>
+</div>
+</div>
+</div>
+<!-- Card 2 - Standard -->
+<div class="group perspective-1000 aspect-[3/4] cursor-pointer">
+<div class="flip-card-inner">
+<div class="flip-card-front dark:bg-slate-800 overflow-hidden shadow-lg" style="background-color: #ffeaea;">
+<img class="w-full h-full object-cover" data-alt="Dreamy outdoor wedding ceremony lighting with fairy lights" src="{{DATA:IMAGE:IMAGE_2}}"/>
+</div>
+<div class="flip-card-back bg-slate-900 flex flex-col items-center justify-center p-6 text-center shadow-lg" style="background-color: #005a91;">
+<span class="material-symbols-outlined text-primary mb-4 scale-125">lightbulb</span>
+<p class="text-white font-semibold text-lg leading-snug">Qual foto transmite mais a energia que você quer no grande dia?</p>
+<button class="mt-6 px-4 py-2 bg-primary rounded-full text-white text-xs font-bold uppercase tracking-widest hover:bg-primary/80 transition-colors shadow-lg shadow-primary/30" style="background-color: #ffffff; color: #0075bb;">Responder</button>
+</div>
+</div>
+</div>
+<!-- Card 3 - Wide/Square-ish -->
+<div class="group perspective-1000 aspect-square cursor-pointer">
+<div class="flip-card-inner">
+<div class="flip-card-front dark:bg-slate-800 overflow-hidden shadow-lg" style="background-color: #ffeaea;">
+<img class="w-full h-full object-cover" data-alt="Modern minimalist wedding venue architecture" src="{{DATA:IMAGE:IMAGE_3}}"/>
+</div>
+<div class="flip-card-back bg-white dark:bg-slate-800 flex flex-col items-center justify-center p-6 text-center shadow-lg border border-slate-100 dark:border-slate-700">
+<span class="material-symbols-outlined text-primary mb-4 scale-125">location_on</span>
+<p class="text-slate-900 dark:text-slate-100 font-semibold text-lg leading-snug">Qual cenário você consegue se imaginar vivendo?</p>
+<button class="mt-6 px-4 py-2 bg-primary/10 text-primary rounded-full text-xs font-bold uppercase tracking-widest hover:bg-primary/20 transition-colors">Responder</button>
+</div>
+</div>
+</div>
+<!-- Card 4 - Extra Tall -->
+<div class="group perspective-1000 aspect-[4/5] cursor-pointer mt-[-20%] md:mt-[-10%]">
+<div class="flip-card-inner">
+<div class="flip-card-front dark:bg-slate-800 overflow-hidden shadow-lg" style="background-color: #ffeaea;">
+<img class="w-full h-full object-cover" data-alt="Detailed close up of wedding dress fabric and lace textures" src="{{DATA:IMAGE:IMAGE_4}}"/>
+</div>
+<div class="flip-card-back bg-primary flex flex-col items-center justify-center p-6 text-center shadow-lg" style="background-color: #0075bb;">
+<span class="material-symbols-outlined text-white/50 mb-4 scale-125">texture</span>
+<p class="text-white font-semibold text-lg leading-snug">Qual composição te chama mais atenção?</p>
+<button class="mt-6 px-4 py-2 bg-white/20 rounded-full text-white text-xs font-bold uppercase tracking-widest hover:bg-white/30 transition-colors">Responder</button>
+</div>
+</div>
+</div></section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[95%] max-w-md bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border border-white/20 dark:border-white/10 shadow-2xl rounded-xl flex justify-around items-center py-3 px-1 z-50" style="background-color: rgba(255, 255, 255, 0.9); border-color: rgba(0, 117, 187, 0.2);">
+<a class="flex flex-col items-center gap-1 text-primary" href="../moodboard_interativo_com_perguntas_visuais/code.html" style="color: #0075bb;">
+<span class="material-symbols-outlined fill-[1]">book</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter">Moodboard</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="../home_miga_-_novas_cores/code.html" style="color: rgba(0, 117, 187, 0.5);">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter">Início</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="../provador_mágico_-_fundo_e8e4d6/code.html" style="color: rgba(0, 117, 187, 0.5);">
+<span class="material-symbols-outlined">checkroom</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter">Provador</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="../chat_miga_-_sem_opções_rápidas/code.html" style="color: rgba(0, 117, 187, 0.5);">
+<span class="material-symbols-outlined">chat</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter">Chat</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="../decorador_de_sonhos_-_novas_cores_2/code.html" style="color: rgba(0, 117, 187, 0.5);">
+<span class="material-symbols-outlined">palette</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter">Decorador</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 hover:text-primary transition-colors" href="../catálogo_de_indicações_-_cores_personalizadas/code.html" style="color: rgba(0, 117, 187, 0.5);">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[8px] font-bold uppercase tracking-tighter">Perfil</span>
+</a>
+</nav>
+<!-- Aesthetic Decorative Elements -->
+<div class="fixed top-20 right-[-50px] w-64 h-64 bg-primary/5 rounded-full blur-[80px] -z-10 pointer-events-none"></div>
+<div class="fixed bottom-20 left-[-50px] w-64 h-64 bg-primary/10 rounded-full blur-[80px] -z-10 pointer-events-none"></div>
+</body></html>
